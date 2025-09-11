@@ -31,17 +31,15 @@
 
 ---
 
-### ⚡ GitHub Stats  
+<!--### ⚡ GitHub Stats  
 ![](https://github-readme-stats.vercel.app/api?username=Kyrill-7&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)  
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Kyrill-7&theme=tokyonight&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Kyrill-7&theme=tokyonight&hide_border=false&layout=compact)  
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Kyrill-7&theme=tokyonight&hide_border=false&layout=compact)  -->
 
 ---
 
-### 🐍 Watch my GitHub Contribution Snake  
-![Snake animation](https://github.com/Kyrill-7/Kyrill-7/blob/output/github-contribution-grid-snake.svg)  
 
----
+
 
 ### ✍️ Random Dev Quote  
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)  
